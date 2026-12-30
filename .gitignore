@@ -1,0 +1,37 @@
+# .NET build & test outputs
+bin/
+obj/
+out/
+publish/
+artifacts/
+*.user
+*.suo
+*.cache
+TestResults/
+coverage/
+*.log
+
+# Local databases & certificates
+*.db
+*.sqlite
+*.sqlite3
+*.pfx
+*.pem
+*.key
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local secrets & environment files
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.*.local.json
+appsettings.Production.json
